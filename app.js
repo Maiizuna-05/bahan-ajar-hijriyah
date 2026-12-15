@@ -26,7 +26,7 @@ function tas(k){document.querySelectorAll('#verbs button').forEach((b,i)=>b.clas
 VB.forEach((v,i)=>{const b=E('button','',v[0]+'َ');b.onclick=()=>tas(i);$('#verbs').append(b)});tas(0);
 
 // Contoh kalimat
-[["ذَهَبَ النَّبِيُّ ﷺ إِلَى الْمَدِيْنَةِ.","Nabi telah pergi ke Madinah."],["خَرَجَ الصَّحَابَةُ مِنْ مَكَّةَ.","Para sahabat telah keluar dari Makkah."],["هُمْ ذَهَبُوْا إِلَى الْمَسْجِدِ.","Mereka (lk) telah pergi ke masjid."],["هِيَ كَتَبَتِ الدَّرْسَ.","Dia (pr) telah menulis pelajaran."],["أَنْتَ فَهِمْتَ الدَّرْسَ.","Kamu (lk) telah memahami pelajaran."],["أَنَا وَصَلْتُ إِلَى الْمَدْرَسَةِ.","Aku telah tiba di sekolah."],["نَحْنُ فَرِحْنَا بِالسَّنَةِ الْهِجْرِيَّةِ الْجَدِيْدَةِ.","Kami bergembira dengan Tahun Hijriyah yang baru."]].forEach(x=>$('#ex').append(E('div','exr say',`<span>${x[1]}</span><span class="ar">${x[0]} 🔊</span>`)).lastChild.dataset.t=x[0]);
+[["ذَهَبَ النَّبِيُّ ﷺ إِلَى الْمَدِيْنَةِ.","Nabi telah pergi ke Madinah."],["خَرَجَ الصَّحَابَةُ مِنْ مَكَّةَ.","Para sahabat telah keluar dari Makkah."],["هُمْ ذَهَبُوْا إِلَى الْمَسْجِدِ.","Mereka (lk) telah pergi ke masjid."],["هِيَ كَتَبَتِ الدَّرْسَ.","Dia (pr) telah menulis pelajaran."],["أَنْتَ فَهِمْتَ الدَّرْسَ.","Kamu (lk) telah memahami pelajaran."],["أَنَا وَصَلْتُ إِلَى الْمَدْرَسَةِ.","Aku telah tiba di sekolah."],["نَحْنُ فَرِحْنَا بِالسَّنَةِ الْهِجْرِيَّةِ الْجَدِيْدَةِ.","Kami bergembira dengan Tahun Hijriyah yang baru."]].forEach(x=>{const d=E('div','exr say',`<span>${x[1]}</span><span class="ar">${x[0]} 🔊</span>`);d.dataset.t=x[0];$('#ex').append(d)});
 
 // Kuis
 let sc=0,tot=0;
